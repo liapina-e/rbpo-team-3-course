@@ -1,0 +1,105 @@
+run_date=2026-12-03 Europe/Moscow
+base_commit=b0da58c03d42ff3483569c642016fa3c40464c5f
+before=clean export of base_commit
+after=uncommitted export of tracked and non-ignored worktree files excluding security/s09/evidence/
+platform=Darwin arm64
+semgrep=1.175.0 CE
+gitleaks=8.30.1
+shallow_clone=false
+commits_reachable_from_refs=48
+commits_scanned_with_patches=47
+semgrep_csharp_files=19
+
+Rule file SHA-256:
+ec0d03ab20eb1fda6e541cf8596ea92108bb5820caecddb3ae01f329b96b86f3  security/s09/semgrep.yml
+9e4ab3dc87b86d3e617109068f591522d4672548fc551c73e40d8db62c65061b  security/s09/gitleaks.toml
+
+Test environment:
+.NET SDK 8.0.428, VSTest 17.11.2, EF Core InMemory.
+NuGet restore used a local cache of packages downloaded from nuget.org.
+The build reported MSB3277 for EF Core Relational 8.0.4 and 8.0.11 in both trees.
+DOTNET_HOSTBUILDER__RELOADCONFIGONCHANGE=false
+DOTNET_USE_POLLING_FILE_WATCHER=1
+Baseline build used the original files plus JwtValidationTests.cs only.
+TRX masks local workspace paths and host names.
+Startup with Jwt__Key unset: exit 134, InvalidOperationException: Jwt:Key must contain at least 32 bytes.
+
+Result:
+tests-before: exit=1; total=1; passed=0; failed=1 (issuer validation disabled)
+tests-after: exit=0; total=15; passed=15; failed=0
+semgrep-before: exit=1; findings=4
+gitleaks-before-current: exit=1; findings=1
+gitleaks-before-history: exit=1; findings=5
+semgrep-after: exit=1; findings=2
+gitleaks-after-current: exit=1; findings=1
+gitleaks-after-history: exit=1; findings=5
+
+Refs used for both history scans:
+b0da58c03d42ff3483569c642016fa3c40464c5f refs/heads/main
+b0da58c03d42ff3483569c642016fa3c40464c5f refs/heads/s09-m2-static-analysis
+b0da58c03d42ff3483569c642016fa3c40464c5f refs/remotes/origin/HEAD
+47751669a74b23d459cdf1acd672bbc96aebf91a refs/remotes/origin/S04.-Обоснование-проектных-решений-безопасности
+789aaabde30880645ad807c7edc94c02326507a0 refs/remotes/origin/feature/m1-core-auth
+8ab59f13977a7f8af48677177b1d81ce1a94b720 refs/remotes/origin/feature/m2-permissions
+008ae27cea695efe35e695f0b67a9767f9c3a2df refs/remotes/origin/feature/m3-file-access
+0b0f8a8dd1cfc7ce7ce3f1c21a9b9c9e487ac29a refs/remotes/origin/feature/m4-listing
+c2ec40ee16352bf88d6ad8aa433b78f2212d6fa3 refs/remotes/origin/final-fixes
+173892d97b8bfb3f00d55fccb45d3828d35150f6 refs/remotes/origin/fix-bugs
+b0bbe70d7c83550c4455de70285e999b8163e429 refs/remotes/origin/liapina-e-patch-1
+9ef4ffaa8d5aeab7391bfb430736de2c47d3587a refs/remotes/origin/liapina-e-patch-2
+f1b87789cce5d30cf0ef04475fb1a43f0b98f3fd refs/remotes/origin/m3-s08-ci-stand
+b174071d643df692c653fc48e83cda1e9005bd14 refs/remotes/origin/m4-tests
+b0da58c03d42ff3483569c642016fa3c40464c5f refs/remotes/origin/main
+e65da3310912b23e54ad216ad9f8088bce33aede refs/remotes/origin/s02-requirements
+0e72ff098f2be3ea0775c4c704bd46d506e23a76 refs/remotes/origin/s07-m1-ec02
+4b8b33dc9e40405258a339d83eabe74f9079e674 refs/remotes/origin/threat-model
+3e37ea7fbd6bc70d86112a87a3b41acbe5630d44 refs/tags/ek1
+
+After snapshot SHA-256:
+1b9df8cf7a559c0c9ef2f8f091c8b844f010a04b31a3abcdb4b8a9554d109250  .dockerignore
+f7e7435e2bc3aa30230970eef49e174ae7c785add2649362fbbad33753cc6c14  .env.example
+b81c4bb7c8f9dc1e36b74258ec30d41463948fe0e3b4bcec72e2ea48031adc98  .github/workflows/ci.yml
+cd4b4189014ecff9e096b5c4a492e4f9b87db011295af0444133eadfcd332374  .gitignore
+99a61d0ed4b95e3d85ce16abc7c6794b06af57872a533f669d744dbcf4e2e455  AI_USAGE.md
+ec4c1e8aac6556420f98425da9bc044f7ef2596867a3ce7484b2b2a048ea1e9e  CONTRIBUTIONS.md
+30b741f5b43ab604371d5a86fdd47f5284de4c7feac86d7a613d4d1843699b43  Dockerfile
+88b2a510a2a069677ebf2d5ec593d49a096d73a372ba22dc6017ea76908980ae  EC-01-jwt-signing-key.md
+a75a1f2c670489eac25a2b062dbdfb3af4b71d8e7fd1a4ad188649280a817a57  EC-02-permission-owner-only.md
+cb9023d71cfd291b9ed1a8d5950b95d1ffb2dc4652b0470983a84403df8a3c82  PROJECT.md
+eb96d84fa8a2ecc3162d1b8df1d28907d5f91687069ee79d970804df3ab91449  README.md
+3e02e4e6398636d052d0f649f98d60cab283ef706522f8ad00dfafa383b2bf6a  TempShare.Api/Auth/JwtTokenService.cs
+be9d56b8ffc33f6c91d5a600cbd62cdd7c0fde72e6034fed5868b7aedede4419  TempShare.Api/Controllers/AuthController.cs
+dbcb152fff6a0840463f38e96f42c87c1430a5f1d473cf34241d760e8cf0c147  TempShare.Api/Controllers/FileListingController.cs
+f8e3be6ef8fb95c5082530d5c42c7dffec6c6764ff7ff5f0e677975b7be39705  TempShare.Api/Controllers/FilesController.cs
+ef8f3c3c4cfcb5be84919066122975a35c0f3ec6b221b71c5e9a4ca4fe8b85c9  TempShare.Api/Controllers/PermissionsController.cs
+1a4dc3c8a3a4bf3a8f5b5ede9e80e52a05a7dd1b29245d4f627852108ac20082  TempShare.Api/Data/AppDbContext.cs
+17af9ff2e6a9ad47ffd830605466d567710cec7280da96b29f11570db99b3c36  TempShare.Api/Dtos/AuthDtos.cs
+009c40822aa99456b04b26cd2d1e9f81c5aed8d28b9c447992ad5a5b873a322d  TempShare.Api/Dtos/FileDtos.cs
+b99810565fc5d7ee7b72878f3d20118fce876d543d64c6dbb0269542a4320d64  TempShare.Api/Dtos/ListingDtos.cs
+3352b3dcdf08b2c5ff66c71a92ebd81c4358e5f41e2916cee595cc98f8fc9439  TempShare.Api/Dtos/PermissionDtos.cs
+9af3b0596384218ef122f8b2888e7f87f1c793a31b53ef7aa366813c077f5546  TempShare.Api/Extensions/ClaimsPrincipalExtensions.cs
+505f10866c6a2212d410aa9204b7c938eabde5133149a8f79eaba00ded7dde37  TempShare.Api/Migrations/20261004150742_InitialCreate.Designer.cs
+c56728e6642980618571c264db6222942fd3424fcfdc35bca646eee10f0eb270  TempShare.Api/Migrations/20261004150742_InitialCreate.cs
+3e1995ad865f323ac8e6919b5b7d73d7727ce7986b5e96faaa9b8b01940b3786  TempShare.Api/Migrations/AppDbContextModelSnapshot.cs
+a17465af2f963902782cc2d2a1a0de0454561ecb3d1a329435675226722e19d7  TempShare.Api/Models/Permission.cs
+02f3873d412c46e87833d4afa5cd393ed4b41f395ac2d5d3a263778f0e9a42fd  TempShare.Api/Models/StoredFile.cs
+05ef1316687aee08caaf48d909be482633ec6c4120b282543449e6f8856cafbc  TempShare.Api/Models/User.cs
+9797ef7cfb9f11c1e3cec077d62cc6a933d5d24be3cd3cd22d1fbabe4856be49  TempShare.Api/Program.cs
+c049d2929fb7753f285833ad1a48ad2cc02ec55d9383cbd2eba9d42cb749b788  TempShare.Api/Storage/FileStorage.cs
+cdee247d1055ec224c30c4d268af9d32655a35b225786ea1476ed572d3926eef  TempShare.Api/TempShare.Api.csproj
+d1505cbbfd9aadc53817fbc33412170ffaf54d7ad3f661c54621c72b9f920d86  TempShare.Api/appsettings.json
+116dacdb8c1d428afc76fb29a20dbd4cf7959699ad44ccc496c5b29c89f07d9f  TempShare.Tests/AccessControlTests.cs
+05ff6797be5defabae1eb2d879aba8d5be1fd5da660db63d493ece246a4a3836  TempShare.Tests/JwtValidationTests.cs
+50cc62d3a8aae47a84179a5ae97b4c01b38e567b91d32a8c3320b389c0a314e9  TempShare.Tests/PermissionOwnershipTests.cs
+343f3452e8c262870f1d01e412c25d9b29bcb1ea3388429d97815d35679f1e20  TempShare.Tests/TempShare.Tests.csproj
+c1333b7eb1e6e1aee29c87ef0828166aa1f0df4617f41ed1bad10cbf5d348263  TempShare.Tests/TempShareFactory.cs
+ceed183067219771ec5a80394f8f61e8655207bfc06e39279621040a5b2f2ac5  TempShare.sln
+e58d00c14095ac8059891db4e3483f5c1c404e026eda24f8df87cf4846cd0276  architecture.png
+90dc2131e8d594ba0aabe5da19ccbcedf2c6b6f9bdcb4539490d5d1849711c92  design-decisions.md
+93ed1cda9c2954ad22b831ee9067178f41b9a82c9954eba12843a26c08db2c29  docker-compose.yml
+40845929208188d39abbc1ebfae55af5d276a8fe12eeeef6bc7a80592f3ee2d1  global.json
+26105ba24a073cf40a9a62471a315048f39efad5ad885338f735e0dd890af4d7  security/s09/README.md
+9e4ab3dc87b86d3e617109068f591522d4672548fc551c73e40d8db62c65061b  security/s09/gitleaks.toml
+ec0d03ab20eb1fda6e541cf8596ea92108bb5820caecddb3ae01f329b96b86f3  security/s09/semgrep.yml
+60e345e94d90b5955ff157818f13ad4ca8973aa4107285f336e26f1fe6e00e6f  security-requirements.md
+efb02df5c7d08ba602bc6e9c0da25d2b3798c48b503422d75ee2d8d26d685a77  threat-model.md

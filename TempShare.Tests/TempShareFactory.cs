@@ -15,6 +15,11 @@ public class TempShareFactory : WebApplicationFactory<Program>
 
     private readonly string _dbName = Guid.NewGuid().ToString();
 
+    public TempShareFactory()
+    {
+        ClientOptions.HandleCookies = false;
+    }
+
     protected override void ConfigureWebHost(IWebHostBuilder builder)
     {
         builder.ConfigureAppConfiguration((_, config) =>

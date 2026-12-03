@@ -1,0 +1,20 @@
+title = "TempShare S09 secret detection"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "tempshare-jwt-key-in-appsettings"
+description = "Literal signing key in TempShare application configuration"
+path = '''(?:^|/)TempShare\.Api/appsettings(?:\.[^/]+)?\.json$'''
+regex = '''"Key"\s*:\s*"([^"\r\n]+)"'''
+secretGroup = 1
+keywords = ['"key"']
+
+[[rules]]
+id = "tempshare-jwt-key-in-env"
+description = "Literal JWT signing key in an environment setting"
+path = '''(?:^|/)\.env(?:\.[^/]*)?$'''
+regex = '''(?im)^\s*(?:export\s+)?(?:jwt_key|jwt__key)\s*=\s*["']?([^"'\s$#][^"'\r\n#]*)'''
+secretGroup = 1
+keywords = ["jwt_key", "jwt__key"]

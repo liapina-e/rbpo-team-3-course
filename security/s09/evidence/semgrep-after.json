@@ -1,0 +1,148 @@
+{
+  "version": "1.175.0",
+  "results": [
+    {
+      "check_id": "tempshare-file-path-review",
+      "path": "TempShare.Api/Storage/FileStorage.cs",
+      "start": {
+        "line": 21,
+        "col": 34,
+        "offset": 639
+      },
+      "end": {
+        "line": 21,
+        "col": 65,
+        "offset": 670
+      },
+      "extra": {
+        "message": "Check the provenance of the path passed to the file system.",
+        "metadata": {},
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "tempshare-file-path-review",
+      "path": "TempShare.Api/Storage/FileStorage.cs",
+      "start": {
+        "line": 31,
+        "col": 16,
+        "offset": 956
+      },
+      "end": {
+        "line": 31,
+        "col": 49,
+        "offset": 989
+      },
+      "extra": {
+        "message": "Check the provenance of the path passed to the file system.",
+        "metadata": {},
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    }
+  ],
+  "errors": [],
+  "paths": {
+    "scanned": [
+      "TempShare.Api/Auth/JwtTokenService.cs",
+      "TempShare.Api/Controllers/AuthController.cs",
+      "TempShare.Api/Controllers/FileListingController.cs",
+      "TempShare.Api/Controllers/FilesController.cs",
+      "TempShare.Api/Controllers/PermissionsController.cs",
+      "TempShare.Api/Data/AppDbContext.cs",
+      "TempShare.Api/Dtos/AuthDtos.cs",
+      "TempShare.Api/Dtos/FileDtos.cs",
+      "TempShare.Api/Dtos/ListingDtos.cs",
+      "TempShare.Api/Dtos/PermissionDtos.cs",
+      "TempShare.Api/Extensions/ClaimsPrincipalExtensions.cs",
+      "TempShare.Api/Migrations/20261004150742_InitialCreate.Designer.cs",
+      "TempShare.Api/Migrations/20261004150742_InitialCreate.cs",
+      "TempShare.Api/Migrations/AppDbContextModelSnapshot.cs",
+      "TempShare.Api/Models/Permission.cs",
+      "TempShare.Api/Models/StoredFile.cs",
+      "TempShare.Api/Models/User.cs",
+      "TempShare.Api/Program.cs",
+      "TempShare.Api/Storage/FileStorage.cs"
+    ]
+  },
+  "time": {
+    "rules": [],
+    "rules_parse_time": 0.0008111000061035156,
+    "profiling_times": {
+      "config_time": 0.09883689880371094,
+      "core_time": 0.19356417655944824,
+      "ignores_time": 5.1975250244140625e-05,
+      "total_time": 0.29866695404052734
+    },
+    "parsing_time": {
+      "total_time": 0.0,
+      "per_file_time": {
+        "mean": 0.0,
+        "std_dev": 0.0
+      },
+      "very_slow_stats": {
+        "time_ratio": 0.0,
+        "count_ratio": 0.0
+      },
+      "very_slow_files": []
+    },
+    "scanning_time": {
+      "total_time": 0.07441306114196777,
+      "per_file_time": {
+        "mean": 0.0039164769022088305,
+        "std_dev": 1.574848414756793e-05
+      },
+      "very_slow_stats": {
+        "time_ratio": 0.0,
+        "count_ratio": 0.0
+      },
+      "very_slow_files": []
+    },
+    "matching_time": {
+      "total_time": 0.0,
+      "per_file_and_rule_time": {
+        "mean": 0.0,
+        "std_dev": 0.0
+      },
+      "very_slow_stats": {
+        "time_ratio": 0.0,
+        "count_ratio": 0.0
+      },
+      "very_slow_rules_on_files": []
+    },
+    "tainting_time": {
+      "total_time": 0.0,
+      "per_def_and_rule_time": {
+        "mean": 0.0,
+        "std_dev": 0.0
+      },
+      "very_slow_stats": {
+        "time_ratio": 0.0,
+        "count_ratio": 0.0
+      },
+      "very_slow_rules_on_defs": []
+    },
+    "fixpoint_timeouts": [],
+    "prefiltering": {
+      "project_level_time": 0.0,
+      "file_level_time": 0.0,
+      "rules_with_project_prefilters_ratio": 0.0,
+      "rules_with_file_prefilters_ratio": 1.0,
+      "rules_selected_ratio": 0.02631578947368421,
+      "rules_matched_ratio": 0.02631578947368421
+    },
+    "targets": [],
+    "total_bytes": 0,
+    "max_memory_bytes": 128637120
+  },
+  "engine_requested": "OSS",
+  "skipped_rules": [],
+  "profiling_results": []
+}

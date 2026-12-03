@@ -1,0 +1,20 @@
+[
+  {
+    "RuleID": "generic-api-key",
+    "Description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+    "StartLine": 12,
+    "EndLine": 12,
+    "StartColumn": 26,
+    "EndColumn": 86,
+    "File": "TempShare.Tests/TempShareFactory.cs",
+    "SymlinkFile": "",
+    "Commit": "",
+    "Entropy": 3.9340096,
+    "Author": "",
+    "Email": "",
+    "Date": "",
+    "Message": "",
+    "Tags": [],
+    "Fingerprint": "TempShare.Tests/TempShareFactory.cs:generic-api-key:12"
+  }
+]

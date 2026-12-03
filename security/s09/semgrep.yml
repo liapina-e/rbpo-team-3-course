@@ -1,0 +1,32 @@
+rules:
+  - id: tempshare-sql-commandtext
+    languages: [csharp]
+    severity: WARNING
+    message: Review the data flow and parameter binding for this SQL command.
+    pattern: $COMMAND.CommandText = $SQL;
+
+  - id: tempshare-ef-raw-sql
+    languages: [csharp]
+    severity: WARNING
+    message: Review the SQL string and parameter binding at this EF Core call.
+    pattern-either:
+      - pattern: $SOURCE.FromSqlRaw(...)
+      - pattern: $DATABASE.ExecuteSqlRaw(...)
+      - pattern: $DATABASE.ExecuteSqlRawAsync(...)
+      - pattern: $DATABASE.SqlQueryRaw<$TYPE>(...)
+
+  - id: tempshare-jwt-context-validation-disabled
+    languages: [csharp]
+    severity: ERROR
+    message: D-03 requires JWT validation of both issuer and audience.
+    pattern-either:
+      - pattern: ValidateIssuer = false
+      - pattern: ValidateAudience = false
+
+  - id: tempshare-file-path-review
+    languages: [csharp]
+    severity: WARNING
+    message: Check the provenance of the path passed to the file system.
+    pattern-either:
+      - pattern: System.IO.File.Create($PATH)
+      - pattern: System.IO.File.OpenRead($PATH)
