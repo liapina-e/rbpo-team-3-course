@@ -1,0 +1,370 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="e2d8ed56-d530-433f-90e2-0b275c1bb665" name="@MacBook-Pro-Tatevik 2026-12-03 23:06:32" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-03T23:06:33.0005310+03:00" queuing="2026-12-03T23:06:33.0005310+03:00" start="2026-12-03T23:06:31.4202910+03:00" finish="2026-12-03T23:06:34.0094030+03:00" />
+  <TestSettings name="default" id="c151c787-3a65-4b72-ab52-c8765a98c717">
+    <Deployment runDeploymentRoot="_MacBook-Pro-Tatevik_2026-12-03_23_06_32" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="554717a9-87da-41a6-a1b4-f52aef610e1d" testId="a1265ead-1603-6f35-0ce0-75b3e08551d4" testName="TempShare.Tests.AccessControlTests.Download_ByOwner_Returns200" computerName="[local]" duration="00:00:00.1115270" startTime="2026-12-03T23:06:33.4374390+03:00" endTime="2026-12-03T23:06:33.4374390+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="554717a9-87da-41a6-a1b4-f52aef610e1d" />
+    <UnitTestResult executionId="121ebb88-af55-4619-b87c-2d7f132ba734" testId="f636d86b-0c82-5153-b105-8690d4fe0b09" testName="TempShare.Tests.PermissionOwnershipTests.Recipient_CannotGrantToThirdUser_PermissionSetUnchanged" computerName="[local]" duration="00:00:00.3346821" startTime="2026-12-03T23:06:33.3082900+03:00" endTime="2026-12-03T23:06:33.3082900+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="121ebb88-af55-4619-b87c-2d7f132ba734" />
+    <UnitTestResult executionId="0f0bc60d-4e2e-4269-ab6d-e859f0c4bcb2" testId="a1994959-14ee-6498-e345-59240fc4e5e5" testName="TempShare.Tests.AccessControlTests.Recipients_ByNonOwner_Returns404" computerName="[local]" duration="00:00:00.2271767" startTime="2026-12-03T23:06:33.3257340+03:00" endTime="2026-12-03T23:06:33.3257340+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0f0bc60d-4e2e-4269-ab6d-e859f0c4bcb2" />
+    <UnitTestResult executionId="bcdf2b9d-21fe-460b-9358-87bfbfeb3104" testId="361adcde-fbc6-9b05-a9c3-56cf7e9d9f08" testName="TempShare.Tests.JwtValidationTests.BearerOptions_EnforceIssuerAndAudienceFromConfiguration" computerName="[local]" duration="00:00:00.2170188" startTime="2026-12-03T23:06:31.8409400+03:00" endTime="2026-12-03T23:06:31.8409460+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bcdf2b9d-21fe-460b-9358-87bfbfeb3104" />
+    <UnitTestResult executionId="05301331-24b2-444b-822e-037337e7e6d0" testId="e8bae355-a799-ff0f-0e7d-97eba96b64ec" testName="TempShare.Tests.AccessControlTests.Download_ByStrangerWithoutPermission_Returns404" computerName="[local]" duration="00:00:00.2231392" startTime="2026-12-03T23:06:32.6282550+03:00" endTime="2026-12-03T23:06:32.6282550+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="05301331-24b2-444b-822e-037337e7e6d0" />
+    <UnitTestResult executionId="2ae28d78-6172-4f29-a13d-ab3377803aeb" testId="0f3f9693-14ca-940d-4580-cc5b080df7c4" testName="TempShare.Tests.AccessControlTests.Download_WithServerIssuedToken_Works" computerName="[local]" duration="00:00:00.1177095" startTime="2026-12-03T23:06:32.7461410+03:00" endTime="2026-12-03T23:06:32.7461410+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2ae28d78-6172-4f29-a13d-ab3377803aeb" />
+    <UnitTestResult executionId="fbc2f28b-1bfb-41c1-af22-28a7abb2f445" testId="0b795089-b549-d42b-f923-14e6e2f94d6c" testName="TempShare.Tests.AccessControlTests.Download_WithTokenSignedByWrongKey_Returns401" computerName="[local]" duration="00:00:00.1251642" startTime="2026-12-03T23:06:33.0983800+03:00" endTime="2026-12-03T23:06:33.0983800+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fbc2f28b-1bfb-41c1-af22-28a7abb2f445" />
+    <UnitTestResult executionId="c4419a71-589a-4217-860e-335aec241d30" testId="343d78f6-601a-8675-7f2b-b275695a1736" testName="TempShare.Tests.AccessControlTests.Download_AfterRevoke_Returns404" computerName="[local]" duration="00:00:00.2267183" startTime="2026-12-03T23:06:32.9730330+03:00" endTime="2026-12-03T23:06:32.9730330+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c4419a71-589a-4217-860e-335aec241d30" />
+    <UnitTestResult executionId="1b84301f-1e48-42b8-a7b3-6e669fd1bc3b" testId="9445ccd6-22b1-efd3-1c4a-8e34e0fedfb2" testName="TempShare.Tests.PermissionOwnershipTests.Recipient_CannotExtendOwnPermission_ExpiryUnchanged" computerName="[local]" duration="00:00:00.2271896" startTime="2026-12-03T23:06:32.6438960+03:00" endTime="2026-12-03T23:06:32.6438960+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1b84301f-1e48-42b8-a7b3-6e669fd1bc3b" />
+    <UnitTestResult executionId="4f0a5ab7-77e1-4a7f-bc1d-219bba04e97a" testId="bfe7f2c2-7130-b72c-438b-e794a78a3159" testName="TempShare.Tests.AccessControlTests.Download_AfterExpiry_Returns404" computerName="[local]" duration="00:00:00.2160622" startTime="2026-12-03T23:06:33.7687700+03:00" endTime="2026-12-03T23:06:33.7687700+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4f0a5ab7-77e1-4a7f-bc1d-219bba04e97a" />
+    <UnitTestResult executionId="8311dca5-453f-49d3-a8f9-da40c0c245b3" testId="36000c35-5568-ad91-672d-0befb4c4b5f7" testName="TempShare.Tests.AccessControlTests.Grant_ByNonOwner_Returns404_AndGrantsNoAccess" computerName="[local]" duration="00:00:00.7808781" startTime="2026-12-03T23:06:32.4045260+03:00" endTime="2026-12-03T23:06:32.4045260+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8311dca5-453f-49d3-a8f9-da40c0c245b3" />
+    <UnitTestResult executionId="23d9a6af-5196-4329-8032-b7c27d4841f6" testId="e53da707-c2b4-6913-837b-5410289713c0" testName="TempShare.Tests.PermissionOwnershipTests.NonOwner_CannotRevoke_PermissionStaysActive" computerName="[local]" duration="00:00:00.3294019" startTime="2026-12-03T23:06:32.9734460+03:00" endTime="2026-12-03T23:06:32.9734460+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="23d9a6af-5196-4329-8032-b7c27d4841f6" />
+    <UnitTestResult executionId="8305cd31-a5d3-41b5-a795-3878d1ef2acb" testId="5250614e-616e-4af2-839a-558078db567e" testName="TempShare.Tests.PermissionOwnershipTests.Owner_CanGrantAndRevoke_OtherRecipientKeepsAccess" computerName="[local]" duration="00:00:00.7935176" startTime="2026-12-03T23:06:32.4165190+03:00" endTime="2026-12-03T23:06:32.4165190+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8305cd31-a5d3-41b5-a795-3878d1ef2acb" />
+    <UnitTestResult executionId="5b16e867-f02f-4824-b255-7b5344e3ddb4" testId="f2e6e111-d2c2-fa21-a6c5-a7166539a8b6" testName="TempShare.Tests.AccessControlTests.Download_WithoutToken_Returns401" computerName="[local]" duration="00:00:00.1149173" startTime="2026-12-03T23:06:33.5525420+03:00" endTime="2026-12-03T23:06:33.5525420+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5b16e867-f02f-4824-b255-7b5344e3ddb4" />
+    <UnitTestResult executionId="fc982f47-3562-47f6-bc16-4ed8058168a1" testId="706a54c6-7542-a985-3606-82dfa477c218" testName="TempShare.Tests.AccessControlTests.Download_ByRecipientWithActivePermission_Returns200" computerName="[local]" duration="00:00:00.2143605" startTime="2026-12-03T23:06:33.9833060+03:00" endTime="2026-12-03T23:06:33.9833060+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fc982f47-3562-47f6-bc16-4ed8058168a1" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="TempShare.Tests.AccessControlTests.Download_WithoutToken_Returns401" storage="/users/tatevik/documents/codex/2026-12-03/new-chat/rbpo-team-3-course/tempshare.tests/bin/release/net8.0/tempshare.tests.dll" id="f2e6e111-d2c2-fa21-a6c5-a7166539a8b6">
+      <Execution id="5b16e867-f02f-4824-b255-7b5344e3ddb4" />
+      <TestMethod codeBase="[project]/TempShare.Tests/bin/Release/net8.0/TempShare.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="TempShare.Tests.AccessControlTests" name="Download_WithoutToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="TempShare.Tests.JwtValidationTests.BearerOptions_EnforceIssuerAndAudienceFromConfiguration" storage="/users/tatevik/documents/codex/2026-12-03/new-chat/rbpo-team-3-course/tempshare.tests/bin/release/net8.0/tempshare.tests.dll" id="361adcde-fbc6-9b05-a9c3-56cf7e9d9f08">
+      <Execution id="bcdf2b9d-21fe-460b-9358-87bfbfeb3104" />
+      <TestMethod codeBase="[project]/TempShare.Tests/bin/Release/net8.0/TempShare.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="TempShare.Tests.JwtValidationTests" name="BearerOptions_EnforceIssuerAndAudienceFromConfiguration" />
+    </UnitTest>
+    <UnitTest name="TempShare.Tests.PermissionOwnershipTests.NonOwner_CannotRevoke_PermissionStaysActive" storage="/users/tatevik/documents/codex/2026-12-03/new-chat/rbpo-team-3-course/tempshare.tests/bin/release/net8.0/tempshare.tests.dll" id="e53da707-c2b4-6913-837b-5410289713c0">
+      <Execution id="23d9a6af-5196-4329-8032-b7c27d4841f6" />
+      <TestMethod codeBase="[project]/TempShare.Tests/bin/Release/net8.0/TempShare.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="TempShare.Tests.PermissionOwnershipTests" name="NonOwner_CannotRevoke_PermissionStaysActive" />
+    </UnitTest>
+    <UnitTest name="TempShare.Tests.AccessControlTests.Download_WithTokenSignedByWrongKey_Returns401" storage="/users/tatevik/documents/codex/2026-12-03/new-chat/rbpo-team-3-course/tempshare.tests/bin/release/net8.0/tempshare.tests.dll" id="0b795089-b549-d42b-f923-14e6e2f94d6c">
+      <Execution id="fbc2f28b-1bfb-41c1-af22-28a7abb2f445" />
+      <TestMethod codeBase="[project]/TempShare.Tests/bin/Release/net8.0/TempShare.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="TempShare.Tests.AccessControlTests" name="Download_WithTokenSignedByWrongKey_Returns401" />
+    </UnitTest>
+    <UnitTest name="TempShare.Tests.AccessControlTests.Download_AfterExpiry_Returns404" storage="/users/tatevik/documents/codex/2026-12-03/new-chat/rbpo-team-3-course/tempshare.tests/bin/release/net8.0/tempshare.tests.dll" id="bfe7f2c2-7130-b72c-438b-e794a78a3159">
+      <Execution id="4f0a5ab7-77e1-4a7f-bc1d-219bba04e97a" />
+      <TestMethod codeBase="[project]/TempShare.Tests/bin/Release/net8.0/TempShare.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="TempShare.Tests.AccessControlTests" name="Download_AfterExpiry_Returns404" />
+    </UnitTest>
+    <UnitTest name="TempShare.Tests.PermissionOwnershipTests.Recipient_CannotExtendOwnPermission_ExpiryUnchanged" storage="/users/tatevik/documents/codex/2026-12-03/new-chat/rbpo-team-3-course/tempshare.tests/bin/release/net8.0/tempshare.tests.dll" id="9445ccd6-22b1-efd3-1c4a-8e34e0fedfb2">
+      <Execution id="1b84301f-1e48-42b8-a7b3-6e669fd1bc3b" />
+      <TestMethod codeBase="[project]/TempShare.Tests/bin/Release/net8.0/TempShare.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="TempShare.Tests.PermissionOwnershipTests" name="Recipient_CannotExtendOwnPermission_ExpiryUnchanged" />
+    </UnitTest>
+    <UnitTest name="TempShare.Tests.AccessControlTests.Download_ByOwner_Returns200" storage="/users/tatevik/documents/codex/2026-12-03/new-chat/rbpo-team-3-course/tempshare.tests/bin/release/net8.0/tempshare.tests.dll" id="a1265ead-1603-6f35-0ce0-75b3e08551d4">
+      <Execution id="554717a9-87da-41a6-a1b4-f52aef610e1d" />
+      <TestMethod codeBase="[project]/TempShare.Tests/bin/Release/net8.0/TempShare.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="TempShare.Tests.AccessControlTests" name="Download_ByOwner_Returns200" />
+    </UnitTest>
+    <UnitTest name="TempShare.Tests.AccessControlTests.Download_ByRecipientWithActivePermission_Returns200" storage="/users/tatevik/documents/codex/2026-12-03/new-chat/rbpo-team-3-course/tempshare.tests/bin/release/net8.0/tempshare.tests.dll" id="706a54c6-7542-a985-3606-82dfa477c218">
+      <Execution id="fc982f47-3562-47f6-bc16-4ed8058168a1" />
+      <TestMethod codeBase="[project]/TempShare.Tests/bin/Release/net8.0/TempShare.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="TempShare.Tests.AccessControlTests" name="Download_ByRecipientWithActivePermission_Returns200" />
+    </UnitTest>
+    <UnitTest name="TempShare.Tests.AccessControlTests.Grant_ByNonOwner_Returns404_AndGrantsNoAccess" storage="/users/tatevik/documents/codex/2026-12-03/new-chat/rbpo-team-3-course/tempshare.tests/bin/release/net8.0/tempshare.tests.dll" id="36000c35-5568-ad91-672d-0befb4c4b5f7">
+      <Execution id="8311dca5-453f-49d3-a8f9-da40c0c245b3" />
+      <TestMethod codeBase="[project]/TempShare.Tests/bin/Release/net8.0/TempShare.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="TempShare.Tests.AccessControlTests" name="Grant_ByNonOwner_Returns404_AndGrantsNoAccess" />
+    </UnitTest>
+    <UnitTest name="TempShare.Tests.PermissionOwnershipTests.Owner_CanGrantAndRevoke_OtherRecipientKeepsAccess" storage="/users/tatevik/documents/codex/2026-12-03/new-chat/rbpo-team-3-course/tempshare.tests/bin/release/net8.0/tempshare.tests.dll" id="5250614e-616e-4af2-839a-558078db567e">
+      <Execution id="8305cd31-a5d3-41b5-a795-3878d1ef2acb" />
+      <TestMethod codeBase="[project]/TempShare.Tests/bin/Release/net8.0/TempShare.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="TempShare.Tests.PermissionOwnershipTests" name="Owner_CanGrantAndRevoke_OtherRecipientKeepsAccess" />
+    </UnitTest>
+    <UnitTest name="TempShare.Tests.AccessControlTests.Download_WithServerIssuedToken_Works" storage="/users/tatevik/documents/codex/2026-12-03/new-chat/rbpo-team-3-course/tempshare.tests/bin/release/net8.0/tempshare.tests.dll" id="0f3f9693-14ca-940d-4580-cc5b080df7c4">
+      <Execution id="2ae28d78-6172-4f29-a13d-ab3377803aeb" />
+      <TestMethod codeBase="[project]/TempShare.Tests/bin/Release/net8.0/TempShare.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="TempShare.Tests.AccessControlTests" name="Download_WithServerIssuedToken_Works" />
+    </UnitTest>
+    <UnitTest name="TempShare.Tests.AccessControlTests.Download_AfterRevoke_Returns404" storage="/users/tatevik/documents/codex/2026-12-03/new-chat/rbpo-team-3-course/tempshare.tests/bin/release/net8.0/tempshare.tests.dll" id="343d78f6-601a-8675-7f2b-b275695a1736">
+      <Execution id="c4419a71-589a-4217-860e-335aec241d30" />
+      <TestMethod codeBase="[project]/TempShare.Tests/bin/Release/net8.0/TempShare.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="TempShare.Tests.AccessControlTests" name="Download_AfterRevoke_Returns404" />
+    </UnitTest>
+    <UnitTest name="TempShare.Tests.AccessControlTests.Download_ByStrangerWithoutPermission_Returns404" storage="/users/tatevik/documents/codex/2026-12-03/new-chat/rbpo-team-3-course/tempshare.tests/bin/release/net8.0/tempshare.tests.dll" id="e8bae355-a799-ff0f-0e7d-97eba96b64ec">
+      <Execution id="05301331-24b2-444b-822e-037337e7e6d0" />
+      <TestMethod codeBase="[project]/TempShare.Tests/bin/Release/net8.0/TempShare.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="TempShare.Tests.AccessControlTests" name="Download_ByStrangerWithoutPermission_Returns404" />
+    </UnitTest>
+    <UnitTest name="TempShare.Tests.AccessControlTests.Recipients_ByNonOwner_Returns404" storage="/users/tatevik/documents/codex/2026-12-03/new-chat/rbpo-team-3-course/tempshare.tests/bin/release/net8.0/tempshare.tests.dll" id="a1994959-14ee-6498-e345-59240fc4e5e5">
+      <Execution id="0f0bc60d-4e2e-4269-ab6d-e859f0c4bcb2" />
+      <TestMethod codeBase="[project]/TempShare.Tests/bin/Release/net8.0/TempShare.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="TempShare.Tests.AccessControlTests" name="Recipients_ByNonOwner_Returns404" />
+    </UnitTest>
+    <UnitTest name="TempShare.Tests.PermissionOwnershipTests.Recipient_CannotGrantToThirdUser_PermissionSetUnchanged" storage="/users/tatevik/documents/codex/2026-12-03/new-chat/rbpo-team-3-course/tempshare.tests/bin/release/net8.0/tempshare.tests.dll" id="f636d86b-0c82-5153-b105-8690d4fe0b09">
+      <Execution id="121ebb88-af55-4619-b87c-2d7f132ba734" />
+      <TestMethod codeBase="[project]/TempShare.Tests/bin/Release/net8.0/TempShare.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="TempShare.Tests.PermissionOwnershipTests" name="Recipient_CannotGrantToThirdUser_PermissionSetUnchanged" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="a1265ead-1603-6f35-0ce0-75b3e08551d4" executionId="554717a9-87da-41a6-a1b4-f52aef610e1d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f636d86b-0c82-5153-b105-8690d4fe0b09" executionId="121ebb88-af55-4619-b87c-2d7f132ba734" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a1994959-14ee-6498-e345-59240fc4e5e5" executionId="0f0bc60d-4e2e-4269-ab6d-e859f0c4bcb2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="361adcde-fbc6-9b05-a9c3-56cf7e9d9f08" executionId="bcdf2b9d-21fe-460b-9358-87bfbfeb3104" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e8bae355-a799-ff0f-0e7d-97eba96b64ec" executionId="05301331-24b2-444b-822e-037337e7e6d0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0f3f9693-14ca-940d-4580-cc5b080df7c4" executionId="2ae28d78-6172-4f29-a13d-ab3377803aeb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0b795089-b549-d42b-f923-14e6e2f94d6c" executionId="fbc2f28b-1bfb-41c1-af22-28a7abb2f445" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="343d78f6-601a-8675-7f2b-b275695a1736" executionId="c4419a71-589a-4217-860e-335aec241d30" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9445ccd6-22b1-efd3-1c4a-8e34e0fedfb2" executionId="1b84301f-1e48-42b8-a7b3-6e669fd1bc3b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bfe7f2c2-7130-b72c-438b-e794a78a3159" executionId="4f0a5ab7-77e1-4a7f-bc1d-219bba04e97a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="36000c35-5568-ad91-672d-0befb4c4b5f7" executionId="8311dca5-453f-49d3-a8f9-da40c0c245b3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e53da707-c2b4-6913-837b-5410289713c0" executionId="23d9a6af-5196-4329-8032-b7c27d4841f6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5250614e-616e-4af2-839a-558078db567e" executionId="8305cd31-a5d3-41b5-a795-3878d1ef2acb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f2e6e111-d2c2-fa21-a6c5-a7166539a8b6" executionId="5b16e867-f02f-4824-b255-7b5344e3ddb4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="706a54c6-7542-a985-3606-82dfa477c218" executionId="fc982f47-3562-47f6-bc16-4ed8058168a1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="15" executed="15" passed="15" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.8.2+699d445a1a (64-bit .NET 8.0.34)
+[xUnit.net 00:00:00.02]   Discovering: TempShare.Tests
+[xUnit.net 00:00:00.04]   Discovered:  TempShare.Tests
+[xUnit.net 00:00:00.04]   Starting:    TempShare.Tests
+warn: Microsoft.AspNetCore.DataProtection.Repositories.EphemeralXmlRepository[50]
+      Using an in-memory repository. Keys will not be persisted to storage.
+warn: Microsoft.AspNetCore.DataProtection.Repositories.EphemeralXmlRepository[50]
+      Using an in-memory repository. Keys will not be persisted to storage.
+warn: Microsoft.AspNetCore.DataProtection.Repositories.EphemeralXmlRepository[50]
+      Using an in-memory repository. Keys will not be persisted to storage.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[59]
+      Neither user profile nor HKLM registry available. Using an ephemeral key repository. Protected data will be unavailable when application exits.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[59]
+      Neither user profile nor HKLM registry available. Using an ephemeral key repository. Protected data will be unavailable when application exits.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[59]
+      Neither user profile nor HKLM registry available. Using an ephemeral key repository. Protected data will be unavailable when application exits.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+      No XML encryptor configured. Key {accc6d39-6232-4b93-9c33-f370f6f0905b} may be persisted to storage in unencrypted form.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+      No XML encryptor configured. Key {5695c3ca-2808-493a-8419-c652e32369ed} may be persisted to storage in unencrypted form.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+      No XML encryptor configured. Key {e2a596e1-08e6-46f0-8e83-c62f9fe31bc9} may be persisted to storage in unencrypted form.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+warn: Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware[9]
+      A request body size limit could not be applied. This server does not support the IHttpMaxRequestBodySizeFeature.
+warn: Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware[9]
+      A request body size limit could not be applied. This server does not support the IHttpMaxRequestBodySizeFeature.
+warn: Microsoft.AspNetCore.Mvc.Filters.RequestSizeLimitFilter[1]
+      A request body size limit could not be applied. This server does not support the IHttpRequestBodySizeFeature.
+warn: Microsoft.AspNetCore.Mvc.Filters.RequestSizeLimitFilter[1]
+      A request body size limit could not be applied. This server does not support the IHttpRequestBodySizeFeature.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+warn: Microsoft.AspNetCore.DataProtection.Repositories.EphemeralXmlRepository[50]
+      Using an in-memory repository. Keys will not be persisted to storage.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[59]
+      Neither user profile nor HKLM registry available. Using an ephemeral key repository. Protected data will be unavailable when application exits.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+      No XML encryptor configured. Key {6d4e24ab-c4d5-4887-95cd-165367251858} may be persisted to storage in unencrypted form.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+warn: Microsoft.AspNetCore.DataProtection.Repositories.EphemeralXmlRepository[50]
+      Using an in-memory repository. Keys will not be persisted to storage.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[59]
+      Neither user profile nor HKLM registry available. Using an ephemeral key repository. Protected data will be unavailable when application exits.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+      No XML encryptor configured. Key {9bdb12ec-578a-4d01-9b0b-056dfc1ee16b} may be persisted to storage in unencrypted form.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+warn: Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware[9]
+      A request body size limit could not be applied. This server does not support the IHttpMaxRequestBodySizeFeature.
+warn: Microsoft.AspNetCore.Mvc.Filters.RequestSizeLimitFilter[1]
+      A request body size limit could not be applied. This server does not support the IHttpRequestBodySizeFeature.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+warn: Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware[9]
+      A request body size limit could not be applied. This server does not support the IHttpMaxRequestBodySizeFeature.
+warn: Microsoft.AspNetCore.Mvc.Filters.RequestSizeLimitFilter[1]
+      A request body size limit could not be applied. This server does not support the IHttpRequestBodySizeFeature.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+warn: Microsoft.AspNetCore.DataProtection.Repositories.EphemeralXmlRepository[50]
+      Using an in-memory repository. Keys will not be persisted to storage.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[59]
+      Neither user profile nor HKLM registry available. Using an ephemeral key repository. Protected data will be unavailable when application exits.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+      No XML encryptor configured. Key {e91bc7f2-dfde-4887-8e7e-528a10707402} may be persisted to storage in unencrypted form.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+warn: Microsoft.AspNetCore.DataProtection.Repositories.EphemeralXmlRepository[50]
+      Using an in-memory repository. Keys will not be persisted to storage.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[59]
+      Neither user profile nor HKLM registry available. Using an ephemeral key repository. Protected data will be unavailable when application exits.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+      No XML encryptor configured. Key {479c71ec-94c4-48fc-b4f1-aff8c2e9b02e} may be persisted to storage in unencrypted form.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+warn: Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware[9]
+      A request body size limit could not be applied. This server does not support the IHttpMaxRequestBodySizeFeature.
+warn: Microsoft.AspNetCore.Mvc.Filters.RequestSizeLimitFilter[1]
+      A request body size limit could not be applied. This server does not support the IHttpRequestBodySizeFeature.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+warn: Microsoft.AspNetCore.DataProtection.Repositories.EphemeralXmlRepository[50]
+      Using an in-memory repository. Keys will not be persisted to storage.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[59]
+      Neither user profile nor HKLM registry available. Using an ephemeral key repository. Protected data will be unavailable when application exits.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+      No XML encryptor configured. Key {78d065d0-e0b4-4f80-a236-06c95475d2df} may be persisted to storage in unencrypted form.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+warn: Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware[9]
+      A request body size limit could not be applied. This server does not support the IHttpMaxRequestBodySizeFeature.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+warn: Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware[9]
+      A request body size limit could not be applied. This server does not support the IHttpMaxRequestBodySizeFeature.
+warn: Microsoft.AspNetCore.Mvc.Filters.RequestSizeLimitFilter[1]
+      A request body size limit could not be applied. This server does not support the IHttpRequestBodySizeFeature.
+warn: Microsoft.AspNetCore.Mvc.Filters.RequestSizeLimitFilter[1]
+      A request body size limit could not be applied. This server does not support the IHttpRequestBodySizeFeature.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+warn: Microsoft.AspNetCore.DataProtection.Repositories.EphemeralXmlRepository[50]
+      Using an in-memory repository. Keys will not be persisted to storage.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[59]
+      Neither user profile nor HKLM registry available. Using an ephemeral key repository. Protected data will be unavailable when application exits.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+      No XML encryptor configured. Key {1725de8b-c4bf-4736-a237-1949621f453b} may be persisted to storage in unencrypted form.
+warn: Microsoft.AspNetCore.DataProtection.Repositories.EphemeralXmlRepository[50]
+      Using an in-memory repository. Keys will not be persisted to storage.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[59]
+      Neither user profile nor HKLM registry available. Using an ephemeral key repository. Protected data will be unavailable when application exits.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+      No XML encryptor configured. Key {a7002324-df90-42b9-acec-5d2edd17eafe} may be persisted to storage in unencrypted form.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+warn: Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware[9]
+      A request body size limit could not be applied. This server does not support the IHttpMaxRequestBodySizeFeature.
+warn: Microsoft.AspNetCore.Mvc.Filters.RequestSizeLimitFilter[1]
+      A request body size limit could not be applied. This server does not support the IHttpRequestBodySizeFeature.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+warn: Microsoft.AspNetCore.DataProtection.Repositories.EphemeralXmlRepository[50]
+      Using an in-memory repository. Keys will not be persisted to storage.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[59]
+      Neither user profile nor HKLM registry available. Using an ephemeral key repository. Protected data will be unavailable when application exits.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+      No XML encryptor configured. Key {f54f04eb-8ea3-45a0-a1d7-5921f5bbcebf} may be persisted to storage in unencrypted form.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+warn: Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware[9]
+      A request body size limit could not be applied. This server does not support the IHttpMaxRequestBodySizeFeature.
+warn: Microsoft.AspNetCore.Mvc.Filters.RequestSizeLimitFilter[1]
+      A request body size limit could not be applied. This server does not support the IHttpRequestBodySizeFeature.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+warn: Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware[9]
+      A request body size limit could not be applied. This server does not support the IHttpMaxRequestBodySizeFeature.
+warn: Microsoft.AspNetCore.Mvc.Filters.RequestSizeLimitFilter[1]
+      A request body size limit could not be applied. This server does not support the IHttpRequestBodySizeFeature.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+warn: Microsoft.AspNetCore.DataProtection.Repositories.EphemeralXmlRepository[50]
+      Using an in-memory repository. Keys will not be persisted to storage.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[59]
+      Neither user profile nor HKLM registry available. Using an ephemeral key repository. Protected data will be unavailable when application exits.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+      No XML encryptor configured. Key {951988bb-075c-4b9b-a9fd-41abb6e26f97} may be persisted to storage in unencrypted form.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+warn: Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware[9]
+      A request body size limit could not be applied. This server does not support the IHttpMaxRequestBodySizeFeature.
+warn: Microsoft.AspNetCore.Mvc.Filters.RequestSizeLimitFilter[1]
+      A request body size limit could not be applied. This server does not support the IHttpRequestBodySizeFeature.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+warn: Microsoft.AspNetCore.DataProtection.Repositories.EphemeralXmlRepository[50]
+      Using an in-memory repository. Keys will not be persisted to storage.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[59]
+      Neither user profile nor HKLM registry available. Using an ephemeral key repository. Protected data will be unavailable when application exits.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+      No XML encryptor configured. Key {94d1e4ac-80b1-421e-b0ec-887ff64deea4} may be persisted to storage in unencrypted form.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+warn: Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware[9]
+      A request body size limit could not be applied. This server does not support the IHttpMaxRequestBodySizeFeature.
+warn: Microsoft.AspNetCore.Mvc.Filters.RequestSizeLimitFilter[1]
+      A request body size limit could not be applied. This server does not support the IHttpRequestBodySizeFeature.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+warn: Microsoft.AspNetCore.DataProtection.Repositories.EphemeralXmlRepository[50]
+      Using an in-memory repository. Keys will not be persisted to storage.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[59]
+      Neither user profile nor HKLM registry available. Using an ephemeral key repository. Protected data will be unavailable when application exits.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+      No XML encryptor configured. Key {cb523440-893b-4f3f-ae7a-3e335938b92e} may be persisted to storage in unencrypted form.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+warn: Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware[9]
+      A request body size limit could not be applied. This server does not support the IHttpMaxRequestBodySizeFeature.
+warn: Microsoft.AspNetCore.Mvc.Filters.RequestSizeLimitFilter[1]
+      A request body size limit could not be applied. This server does not support the IHttpRequestBodySizeFeature.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+warn: Microsoft.AspNetCore.DataProtection.Repositories.EphemeralXmlRepository[50]
+      Using an in-memory repository. Keys will not be persisted to storage.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[59]
+      Neither user profile nor HKLM registry available. Using an ephemeral key repository. Protected data will be unavailable when application exits.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+      No XML encryptor configured. Key {d7e6d4da-c859-408a-9b25-44dcd2a44052} may be persisted to storage in unencrypted form.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+warn: Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware[9]
+      A request body size limit could not be applied. This server does not support the IHttpMaxRequestBodySizeFeature.
+warn: Microsoft.AspNetCore.Mvc.Filters.RequestSizeLimitFilter[1]
+      A request body size limit could not be applied. This server does not support the IHttpRequestBodySizeFeature.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+[xUnit.net 00:00:02.41]   Finished:    TempShare.Tests
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

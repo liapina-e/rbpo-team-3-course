@@ -198,7 +198,7 @@ curl -i -X POST http://localhost:8080/api/auth/register -H "Content-Type: applic
 
 ### Запуск приложения без контейнера
 
-Для разработки можно поднять в Docker только базу, а приложение запустить через `dotnet run`. Ключ тогда задаётся переменной окружения `Jwt__Key`, иначе регистрация и вход завершаются ошибкой `500`.
+Для разработки можно поднять в Docker только базу, а приложение запустить через `dotnet run`. Ключ задаётся переменной окружения `Jwt__Key`. Приложение завершает запуск с ошибкой, если ключ пустой или короче 32 байт.
 
 ```bash
 export Jwt__Key="$(openssl rand -base64 48)"
@@ -224,4 +224,5 @@ dotnet run --project TempShare.Api
 - [Требования безопасности](security-requirements.md)
 - [Модель угроз](threat-model.md)
 - [Проектные решения](design-decisions.md)
+- [S09. Статический анализ и поиск секретов](security/s09/README.md)
 - [Вклад участников](CONTRIBUTIONS.md)
