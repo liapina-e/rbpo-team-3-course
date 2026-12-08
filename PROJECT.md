@@ -225,4 +225,5 @@ dotnet run --project TempShare.Api
 - [Модель угроз](threat-model.md)
 - [Проектные решения](design-decisions.md)
 - [S09. Статический анализ и поиск секретов](security/s09/README.md)
+- [S11. Состав API, проверка образа и первичные результаты](security/s11/README.md)
 - [Вклад участников](CONTRIBUTIONS.md)
