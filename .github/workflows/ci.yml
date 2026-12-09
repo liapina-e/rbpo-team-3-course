@@ -11,7 +11,7 @@ permissions:
 jobs:
   build-and-test:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
@@ -47,6 +47,33 @@ jobs:
           dotnet test TempShare.sln --configuration Release --no-build
           --logger "trx;LogFileName=tests.trx"
           --results-directory TestResults
+
+      - name: Install verified scanner releases
+        working-directory: ${{ runner.temp }}
+        run: |
+          mkdir -p s11-bin
+          curl -fsSL --retry 3 https://github.com/anchore/syft/releases/download/v1.57.1/syft_1.57.1_linux_amd64.tar.gz -o syft.tar.gz
+          curl -fsSL --retry 3 https://github.com/aquasecurity/trivy/releases/download/v0.76.2/trivy_0.76.2_Linux-64bit.tar.gz -o trivy.tar.gz
+          echo 'bf52519eb57f675d47c07d43213cb6dff6449f3d6d1147ff6701ed91f44eef0c  syft.tar.gz' | sha256sum -c
+          echo 'bc0fc726e017b8927a62b2d3531d7a84ee01769daf5c99ed866dced54089fdbf  trivy.tar.gz' | sha256sum -c
+          tar -xzf syft.tar.gz -C s11-bin syft
+          tar -xzf trivy.tar.gz -C s11-bin trivy
+          echo "$RUNNER_TEMP/s11-bin" >> "$GITHUB_PATH"
+      - name: S11 component and image evidence
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $PSNativeCommandUseErrorActionPreference = $true
+          $out = 'Evidence/s11'
+          $tag = "tempshare:$(git rev-parse --short=12 HEAD)"
+          docker build --tag $tag .
+          docker build --target s11-graph --output "type=local,dest=$out/graph" .
+          docker image inspect --format '{{.Id}}' $tag > "$out/image-id.txt"
+          syft "docker:$tag" -o "cyclonedx-json=$out/image.cdx.json"
+          trivy fs --scanners vuln --list-all-pkgs --format json --output "$out/sca.json" "$out/graph"
+          trivy image --image-src docker --scanners vuln --list-all-pkgs --format json --output "$out/image-scan.json" $tag
+          syft version > "$out/tools.txt"
+          trivy --version >> "$out/tools.txt"
 
       - name: Upload evidence
         if: always()

@@ -3,16 +3,21 @@ WORKDIR /source
 
 COPY global.json ./
 COPY TempShare.Api/TempShare.Api.csproj TempShare.Api/
-RUN dotnet restore TempShare.Api/TempShare.Api.csproj
+RUN dotnet restore TempShare.Api/TempShare.Api.csproj --use-lock-file --lock-file-path /tmp/packages.lock.json
 
 COPY TempShare.Api/ TempShare.Api/
 RUN dotnet publish TempShare.Api/TempShare.Api.csproj --configuration Release --no-restore --output /app -p:UseAppHost=false
 
-FROM mcr.microsoft.com/dotnet/aspnet:8.0.34@sha256:dccacae9e0e103b5d3ba5fbe442dd8d3316b990cd8f2ec9be0a0ec9db0c0e520 AS runtime
+RUN mkdir -p /storage
+
+FROM scratch AS s11-graph
+COPY --from=build /tmp/packages.lock.json /packages.lock.json
+
+FROM mcr.microsoft.com/dotnet/aspnet:8.0.34-noble-chiseled-extra@sha256:85063596009fe20db4108253acfff4edd36a60c343fec5d2fd6da53d4f1d9f5d AS runtime
 WORKDIR /app
 ENV ASPNETCORE_HTTP_PORTS=8080
 COPY --from=build /app ./
-RUN mkdir -p /app/storage && chown $APP_UID /app/storage
+COPY --from=build --chown=1654:1654 /storage/ ./storage/
 USER $APP_UID
 EXPOSE 8080
 ENTRYPOINT ["dotnet", "TempShare.Api.dll"]
