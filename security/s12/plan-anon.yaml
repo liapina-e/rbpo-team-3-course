@@ -40,7 +40,7 @@ jobs:
   - type: report
     parameters:
       template: traditional-json
-      reportDir: /zap/wrk/evidence
+      reportDir: /zap/wrk/evidence/${STAGE}
       reportFile: anon.json
       reportTitle: TempShare anonymous DAST
       displayReport: false

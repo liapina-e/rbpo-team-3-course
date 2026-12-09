@@ -37,7 +37,7 @@ file_id=$(curl -fs -X POST "$base/api/files" -H "Authorization: Bearer $token" \
   curl -s -D - -o /dev/null "$base/api/files/mine"
 } > "$out/manual.txt"
 
-export FILE_ID="$file_id" DAST_TOKEN="$token"
+export FILE_ID="$file_id" DAST_TOKEN="$token" STAGE="$1"
 set +e
 "${dc[@]}" --profile scan run --rm zap-anon > "$out/zap-anon.log.txt" 2>&1
 anon_exit=$?

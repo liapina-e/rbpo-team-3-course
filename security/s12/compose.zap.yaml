@@ -8,6 +8,7 @@ services:
     depends_on: [api]
     environment:
       FILE_ID: ${FILE_ID:-}
+      STAGE: ${STAGE:-}
     volumes:
       - ./security/s12:/zap/wrk:rw
     working_dir: /zap/wrk
@@ -20,6 +21,7 @@ services:
     depends_on: [api]
     environment:
       FILE_ID: ${FILE_ID:-}
+      STAGE: ${STAGE:-}
       ZAP_AUTH_HEADER: Authorization
       ZAP_AUTH_HEADER_VALUE: Bearer ${DAST_TOKEN:-}
       ZAP_AUTH_HEADER_SITE: api

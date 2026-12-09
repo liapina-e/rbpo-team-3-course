@@ -40,7 +40,7 @@ jobs:
   - type: report
     parameters:
       template: traditional-json
-      reportDir: /zap/wrk/evidence
+      reportDir: /zap/wrk/evidence/${STAGE}
       reportFile: auth.json
       reportTitle: TempShare authenticated DAST
       displayReport: false
