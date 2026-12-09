@@ -65,6 +65,16 @@ builder.Services.AddSwaggerGen(c =>
 
 WebApplication app = builder.Build();
 
+app.Use(async (context, next) =>
+{
+    context.Response.OnStarting(() =>
+    {
+        context.Response.Headers["X-Content-Type-Options"] = "nosniff";
+        return Task.CompletedTask;
+    });
+    await next();
+});
+
 // Resolve the bearer options before database setup so invalid JWT configuration fails on startup.
 _ = app.Services.GetRequiredService<IOptionsMonitor<JwtBearerOptions>>()
     .Get(JwtBearerDefaults.AuthenticationScheme);

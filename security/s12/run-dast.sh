@@ -2,7 +2,7 @@
 set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
 
-out=security/s12/evidence
+out=security/s12/evidence/${1:?usage: run-dast.sh before or after}
 base=http://127.0.0.1:8080
 dc=(docker compose -f docker-compose.yml -f security/s12/compose.zap.yaml)
 

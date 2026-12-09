@@ -1,0 +1,54 @@
+ Container tempshare-db  Running
+ Container rbpo-team-3-course-api-1  Running
+ Container tempshare-db  Waiting
+ Container tempshare-db  Healthy
+Found Java version 17.0.21.1
+Available memory: 7836 MB
+Using JVM args: -Xmx1959m
+206 [main] INFO  org.parosproxy.paros.Constant - Copying default configuration to /home/zap/.ZAP/config.xml
+249 [main] INFO  org.parosproxy.paros.Constant - Creating directory /home/zap/.ZAP/session
+250 [main] INFO  org.parosproxy.paros.Constant - Creating directory /home/zap/.ZAP/dirbuster
+250 [main] INFO  org.parosproxy.paros.Constant - Creating directory /home/zap/.ZAP/fuzzers
+250 [main] INFO  org.parosproxy.paros.Constant - Creating directory /home/zap/.ZAP/plugin
+Dec 09, 2026 10:14:25 PM java.util.prefs.FileSystemPreferences$1 run
+INFO: Created user preferences directory.
+Job openapi set apiUrl = http://api:8080/swagger/v1/swagger.json
+Job openapi set targetUrl = http://api:8080
+Job openapi set context = tempshare
+Job requestor set name = anon-files-mine
+Job requestor set url = http://api:8080/api/files/mine
+Job requestor set method = GET
+Job requestor set responseCode = 401
+Job requestor set name = anon-files-shared
+Job requestor set url = http://api:8080/api/files/shared-with-me
+Job requestor set method = GET
+Job requestor set responseCode = 401
+Job requestor set name = anon-file-content
+Job requestor set url = http://api:8080/api/files/${FILE_ID}/content
+Job requestor set method = GET
+Job requestor set responseCode = 401
+Job requestor set name = anon-file-recipients
+Job requestor set url = http://api:8080/api/files/${FILE_ID}/recipients
+Job requestor set method = GET
+Job requestor set responseCode = 401
+Job passiveScan-wait set maxDuration = 2
+Job report set template = traditional-json
+Job report set reportDir = /zap/wrk/evidence
+Job report set reportFile = anon.json
+Job report set reportTitle = TempShare anonymous DAST
+Job report set displayReport = false
+Job openapi started
+Job openapi added 10 URLs
+Job openapi finished, time taken: 00:00:00
+Job requestor started
+Job requestor requesting URL http://api:8080/api/files/mine
+Job requestor requesting URL http://api:8080/api/files/shared-with-me
+Job requestor requesting URL http://api:8080/api/files/773b5736-1b28-435f-b134-1ad4d05c066b/content
+Job requestor requesting URL http://api:8080/api/files/773b5736-1b28-435f-b134-1ad4d05c066b/recipients
+Job requestor finished, time taken: 00:00:00
+Job passiveScan-wait started
+Job passiveScan-wait finished, time taken: 00:00:02
+Job report started
+Job report generated report /zap/wrk/evidence/anon.json
+Job report finished, time taken: 00:00:00
+Automation plan succeeded!
