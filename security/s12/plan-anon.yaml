@@ -1,0 +1,46 @@
+env:
+  contexts:
+    - name: tempshare
+      urls:
+        - http://api:8080
+      includePaths:
+        - 'http://api:8080/(swagger/v1/swagger\.json|api/.*)'
+  parameters:
+    failOnError: true
+    failOnWarning: false
+    progressToStdout: true
+    maxDuration: 10
+jobs:
+  - type: openapi
+    parameters:
+      apiUrl: http://api:8080/swagger/v1/swagger.json
+      targetUrl: http://api:8080
+      context: tempshare
+  - type: requestor
+    requests:
+      - name: anon-files-mine
+        url: http://api:8080/api/files/mine
+        method: GET
+        responseCode: 401
+      - name: anon-files-shared
+        url: http://api:8080/api/files/shared-with-me
+        method: GET
+        responseCode: 401
+      - name: anon-file-content
+        url: http://api:8080/api/files/${FILE_ID}/content
+        method: GET
+        responseCode: 401
+      - name: anon-file-recipients
+        url: http://api:8080/api/files/${FILE_ID}/recipients
+        method: GET
+        responseCode: 401
+  - type: passiveScan-wait
+    parameters:
+      maxDuration: 2
+  - type: report
+    parameters:
+      template: traditional-json
+      reportDir: /zap/wrk/evidence
+      reportFile: anon.json
+      reportTitle: TempShare anonymous DAST
+      displayReport: false
