@@ -1,0 +1,36 @@
+services:
+  api:
+    networks: [default, dast]
+
+  zap-anon:
+    image: ${ZAP_IMAGE:-zaproxy/zap-stable}
+    profiles: [scan]
+    depends_on: [api]
+    environment:
+      FILE_ID: ${FILE_ID:-}
+      STAGE: ${STAGE:-}
+    volumes:
+      - ./security/s12:/zap/wrk:rw
+    working_dir: /zap/wrk
+    command: ["zap.sh", "-cmd", "-autorun", "/zap/wrk/plan-anon.yaml"]
+    networks: [dast]
+
+  zap-auth:
+    image: ${ZAP_IMAGE:-zaproxy/zap-stable}
+    profiles: [scan]
+    depends_on: [api]
+    environment:
+      FILE_ID: ${FILE_ID:-}
+      STAGE: ${STAGE:-}
+      ZAP_AUTH_HEADER: Authorization
+      ZAP_AUTH_HEADER_VALUE: Bearer ${DAST_TOKEN:-}
+      ZAP_AUTH_HEADER_SITE: api
+    volumes:
+      - ./security/s12:/zap/wrk:rw
+    working_dir: /zap/wrk
+    command: ["zap.sh", "-cmd", "-autorun", "/zap/wrk/plan-auth.yaml"]
+    networks: [dast]
+
+networks:
+  dast:
+    internal: true

@@ -1,0 +1,13 @@
+run_date=2026-12-09T22:19:47Z
+commit=5df87002a99d1892e305fe0c3074d2998ecc32c6
+tree_before_run=clean
+api_image_id=sha256:db0ac404803ba6fa1450231966979c762f3b3d987564208cd927a24184f47571
+zap_image=zaproxy/zap-stable@sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c
+target=http://api:8080 (internal network dast), host port 127.0.0.1:8080
+test_user=dast-1796854759 (registered for this run)
+zap_anon_exit=0
+zap_auth_exit=0
+
+e18cb1f228a73478fd473ccfa30fffbf4d9d0246564c55274abfbc61eccb6d57  anon.json
+30dfdb92f140583af6a2a3fafce260d975acad87f7c0d35be2dad62ecbbdc4b6  auth.json
+e472493c03c8075ba6410c31dbc0aa45d009be5b2c0e35d37098382b43bd761b  manual.txt

@@ -1,0 +1,26 @@
+GET /api/files/mine anonymous: 401
+GET /api/files/mine bearer: 200
+GET /api/files/shared-with-me anonymous: 401
+GET /api/files/shared-with-me bearer: 200
+GET /api/files/3fc2aeee-17a7-43c0-9511-6ab08b658730/content anonymous: 401
+GET /api/files/3fc2aeee-17a7-43c0-9511-6ab08b658730/content bearer: 200
+GET /api/files/3fc2aeee-17a7-43c0-9511-6ab08b658730/recipients anonymous: 401
+GET /api/files/3fc2aeee-17a7-43c0-9511-6ab08b658730/recipients bearer: 200
+
+Response headers, GET /api/files/mine with bearer:
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
+Date: Wed, 09 Dec 2026 22:19:19 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+X-Content-Type-Options: nosniff
+
+Response headers, GET /api/files/mine anonymous:
+HTTP/1.1 401 Unauthorized
+Content-Type: application/problem+json; charset=utf-8
+Date: Wed, 09 Dec 2026 22:19:19 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+WWW-Authenticate: Bearer
+X-Content-Type-Options: nosniff
+
