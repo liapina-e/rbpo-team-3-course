@@ -24,5 +24,5 @@
 
 - Почему понадобилась E-07: `AccessControlTests` гоняются на EF InMemory, а стенд работает на PostgreSQL. Npgsql пишет в `timestamp with time zone` только время в UTC, InMemory принимает любое. Значит, зеленые тесты не доказывают, что на стенде выдача и срок работают так же. Проверили на стенде: срок соблюдается, но выдача в формате из тестов падает.
 - Пробелы: F-06 и F-09 открыты. SR-03 в части метаданных, SR-05 и SR-07 автотестами не покрыты.
-- Как повторить: сборка, тесты, SAST, секреты и шаг S11 — раздел 10 [PROJECT.md](../PROJECT.md) и CI. DAST — `./security/s12/run-dast.sh after`. Ручной запуск Semgrep и Gitleaks — команды в [S09](s09/README.md).
+- Как повторить: сборка, тесты, SAST, секреты и шаг S11 — раздел 10 [PROJECT.md](../PROJECT.md) и CI. DAST — `./security/s12/run-dast.sh after`. Ручной запуск Semgrep и Gitleaks — команды в [S09](s09/README.md). Проверка на PostgreSQL (E-07) — поднять стенд `docker compose up --build -d` и запустить `./security/pg-check/run.sh`, ожидаемые коды как в [result.txt](pg-check/result.txt).
 - Что меняет вывод: любая правка кода, Dockerfile или CI. Тогда нужен новый прогон CI, а при изменении API еще и DAST.
