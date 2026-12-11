@@ -232,6 +232,8 @@ dotnet test TempShare.sln --configuration Release
 - [Требования безопасности](security-requirements.md)
 - [Модель угроз](threat-model.md)
 - [Проектные решения](design-decisions.md)
+- [EC-01. Ключ подписи JWT в публичном репозитории](EC-01-jwt-signing-key.md)
+- [EC-02. Распоряжаться разрешениями может только владелец файла](EC-02-permission-owner-only.md)
 - [S09. Статический анализ и поиск секретов](security/s09/README.md)
 - [S11. Состав API, проверка образа и первичные результаты](security/s11/README.md)
 - [S12. DAST](security/s12/README.md)
@@ -239,3 +241,4 @@ dotnet test TempShare.sln --configuration Release
 - [Индекс свидетельств](security/evidence-index.md)
 - [Решение о выпуске](security/release-decision.md)
 - [Вклад участников](CONTRIBUTIONS.md)
+- [Использование генеративного ИИ](AI_USAGE.md)

@@ -1,0 +1,10 @@
+commit 395495b883cc20a8e52114a529d50c307b9a25cb
+image sha256:836946f76eb0e12fa195cd1e334d64f83d64d13efaab2a66888d719960fa99e0
+grant +00:00: 500
+grant без зоны: 500
+grant Z, срок 30 с: 200
+bob до срока: 200
+carol: 404
+bob после срока: 404
+alice после срока: 200
+лог api: Kind=Local Kind=Unspecified 
