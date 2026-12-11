@@ -1,7 +1,7 @@
 # S11. Зависимости и образ TempShare
 
-**AVC-S11-01.** В исходном образе Trivy обнаружил CVE-2025-6020 в четырёх пакетах PAM. TempShare использует BCrypt и JWT, поэтому для API выбрали ASP.NET 8.0.34 Noble Chiseled Extra. Повторный скан и ведомость компонентов (SBOM) подтвердили отсутствие PAM. Прошли все 15 тестов.
+**AVC-S11-01.** В [исходном отчёте Trivy](image-scan-before.json) для локальной сборки `4339977` зафиксирована CVE-2025-6020 в четырёх пакетах PAM. TempShare использует BCrypt и JWT, поэтому для API выбрали ASP.NET 8.0.34 Noble Chiseled Extra. Повторный скан и ведомость компонентов (SBOM) подтвердили отсутствие PAM. Прошли все 15 тестов.
 
 По lock-файлу API Trivy проверил 54 NuGet-пакета. В базе этого прогона известных уязвимостей для них не найдено. В пакетах ОС осталось 44 записи (26 уникальных ID). Перед выпуском нужно проверить обновление базового образа и повторить сканирование.
 
-Для повторной проверки запустите [CI](../../.github/workflows/ci.yml). В артефакте `ci-evidence-<sha>-<attempt>` файл `Evidence/run-info.txt` содержит коммит, а каталог `Evidence/s11/` — ID образа, версии инструментов, lock-файл, CycloneDX SBOM и отчёты Trivy по зависимостям и образу.
+[Прогон CI для `cf61319`](https://github.com/liapina-e/rbpo-team-3-course/actions/runs/48144637994) прошёл успешно. В [артефакте этого прогона](https://github.com/liapina-e/rbpo-team-3-course/actions/runs/48144637994/artifacts/16208606896) файл `Evidence/run-info.txt` содержит коммит, а каталог `Evidence/s11/` — ID образа, версии инструментов, lock-файл, CycloneDX SBOM и отчёты Trivy по зависимостям и образу.
