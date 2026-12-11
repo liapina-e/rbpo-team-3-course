@@ -217,7 +217,15 @@ dotnet run --project TempShare.Api
 
 ### Сборка и тесты в CI
 
-При каждом пуше GitHub Actions собирает решение и выполняет тесты (`.github/workflows/ci.yml`). Результат прогона с номером проверенного коммита (`Evidence/run-info.txt`) и отчётом тестов сохраняется артефактом `ci-evidence-<commit>`.
+При каждом пуше GitHub Actions выполняет Semgrep и Gitleaks правилами S09, собирает решение, выполняет тесты и шаг S11 (`.github/workflows/ci.yml`). Артефакт `ci-evidence-<commit>-<попытка>`: `Evidence/run-info.txt` с коммитом, `TestResults/tests.trx`, в `Evidence/s09/` отчеты SAST и секретов, в `Evidence/s11/` ID образа, SBOM и отчеты Trivy.
+
+Тесты локально, ключ и база не нужны:
+
+```bash
+dotnet test TempShare.sln --configuration Release
+```
+
+Ожидается 19 пройдено, 0 ошибок.
 
 ## Документы проекта
 
@@ -228,4 +236,6 @@ dotnet run --project TempShare.Api
 - [S11. Состав API, проверка образа и первичные результаты](security/s11/README.md)
 - [S12. DAST](security/s12/README.md)
 - [Реестр находок](security/findings-register.md)
+- [Индекс свидетельств](security/evidence-index.md)
+- [Решение о выпуске](security/release-decision.md)
 - [Вклад участников](CONTRIBUTIONS.md)
